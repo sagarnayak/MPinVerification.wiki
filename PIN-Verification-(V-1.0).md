@@ -84,7 +84,7 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
 
 5. REPORT_CODE Table
 
-        REPORT CODE    REPORT_NAME                                MESSAGE
-        10             REPORT_CODE_SUCCESS_PIN_SET                new pin setting is successful.
-        15             REPORT_CODE_SUCCESS_PIN_VERIFY             pin verification is successful.
-        11             REPORT_CODE_WRONG_OPERATION_TYPE           wrong operation type is sent
+        REPORT CODE  REPORT_NAME                           MESSAGE
+        10           REPORT_CODE_SUCCESS_PIN_SET           new pin setting is successful.
+        15           REPORT_CODE_SUCCESS_PIN_VERIFY        pin verification is successful.
+        11           REPORT_CODE_WRONG_OPERATION_TYPE      wrong operation type is sent
