@@ -38,3 +38,29 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
                                 .putExtra(Utils.ICON_ID, R.mipmap.ic_launcher)
                                 .putExtra(Utils.NUMBER_OF_DIGITS, 4),
                         Utils.PIN_REQUEST_CODE);
+
+     you can give `MAX_NUMBER_OF_TRIES` beforehand to be used at verification. if max no of tries is not given at the time of verification intent fire this value will be used. if no value is passed here and at the time of verification, the default is infinity. (Optional)
+
+     if you pass intent with `OPERATION_TYPE_SET_NEW_PIN` then the pin set before will be destroyed and new pin will be set. if you dont pass any type it will return with error.
+
+     you can send id (`ICON_ID`) if a drawable icon to be set at the pin activity to give it a feel of in-app instance. (Optional)
+
+     you can send a `NUMBER_OF_DIGITS` that the password must be. if you dont pass a max no of digits the default is 15. (Optional)
+
+     the request code is defined to make is easy for operation, `PIN_REQUEST_CODE`.
+3. To do verification you have to send a operation type specifically for verification:
+
+        startActivityForResult(new Intent(MainActivity.this, Pin.class)
+                                .putExtra(Utils.OPERATION_TYPE, Utils.OPERATION_TYPE_VERIFY_PIN)
+                                .putExtra(Utils.MAX_NUMBER_OF_TRIES, 3)
+                                .putExtra(Utils.ICON_ID, R.mipmap.ic_launcher)
+                        Utils.PIN_REQUEST_CODE);
+
+     To do a pin verification send a operation type as `OPERATION_TYPE_VERIFY_PIN`. and if no previous pin is present in the library it will automatically take you to set a new pin.
+
+     if you want you can send max number of tries for the user. if you dont send any then it will search for max number tries sent during the set new pin. and if not found it will set it to default value infinity. (Optional)
+
+     you can also set a icon at the top if you want. (Optional)
+
+     the request code is set for easy operation.
+4. To get the result in `onActivityResult()`
