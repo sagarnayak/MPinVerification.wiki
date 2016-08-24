@@ -3,3 +3,10 @@
 Ever wanted to add an extra layer of security to your android app. give a pin verification to your android app. do the pin verification each time the user enter the app. just add this project to your android app. and with few lines you are good to go for adding an security layer to your application.
 
 ###what you can expect here -
+1. Set a new pin for a user with a single line.
+2. You can either set the number of digits in pin or the default is 15.
+3. To get a feeling of native page, you can set your app icon to the library by passing a id of the drawable.
+4. You can set the number of tries for a user to verify the pin or it is infinity by default.
+5. You can get all result in startActivityForResult() with the specific error or success message.
+
+###How to use
