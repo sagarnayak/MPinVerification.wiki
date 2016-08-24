@@ -10,3 +10,8 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
 5. You can get all result in startActivityForResult() with the specific error or success message.
 
 ###How to use
+1. Importing
+
+      You can add the `lib` module from this git project to you application. and compile it in your app gradle.
+
+      To do it through dependency do following steps:-
