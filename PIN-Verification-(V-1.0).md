@@ -30,3 +30,11 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
         dependencies {
 	        compile 'com.github.sagarnayak:MPinVerification:1.0'
         }
+2. To start the pin verification you can specifically start the activity with setNewPin. to do this:
+
+        startActivityForResult(new Intent(MainActivity.this, Pin.class)
+                                .putExtra(Utils.OPERATION_TYPE, Utils.OPERATION_TYPE_SET_NEW_PIN)
+                                .putExtra(Utils.MAX_NUMBER_OF_TRIES, 3)
+                                .putExtra(Utils.ICON_ID, R.mipmap.ic_launcher)
+                                .putExtra(Utils.NUMBER_OF_DIGITS, 4),
+                        Utils.PIN_REQUEST_CODE);
