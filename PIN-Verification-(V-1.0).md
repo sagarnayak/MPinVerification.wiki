@@ -76,6 +76,6 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
         } else if (resultCode == Activity.RESULT_CANCELED) {
             if (requestCode == Utils.PIN_REQUEST_CODE) {
                 Log.i("log", "cancelled" + data.getStringExtra(Utils.REPORT) + " report code : " + data.getIntExtra(Utils.REPORT_CODE, 0));
-            }
+          }
+         }
         }
-    }
