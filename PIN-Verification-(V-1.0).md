@@ -15,3 +15,12 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
       You can add the `lib` module from this git project to you application. and compile it in your app gradle.
 
       To do it through dependency do following steps:-
+
+          In the project level gradle-
+
+allprojects {
+		repositories {
+			...
+			maven { url "https://jitpack.io" }
+		}
+	}
