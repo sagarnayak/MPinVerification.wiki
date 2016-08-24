@@ -22,4 +22,5 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
 		repositories {
 			...
 			maven { url "https://jitpack.io" }
-		}}
+		 }
+         }
