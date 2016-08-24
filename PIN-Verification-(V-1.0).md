@@ -24,3 +24,9 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
 			maven { url "https://jitpack.io" }
            }
         }
+
+       In the app level gradle-
+
+        dependencies {
+	        compile 'com.github.sagarnayak:MPinVerification:1.0'
+        }
