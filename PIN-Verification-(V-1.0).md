@@ -70,12 +70,15 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
         super.onActivityResult(requestCode, resultCode, data);
         if (resultCode == Activity.RESULT_OK) {
             if (requestCode == Utils.PIN_REQUEST_CODE) {
-                Log.i("log", "report : " + data.getStringExtra(Utils.REPORT) + " Report code : " + data.getIntExtra(Utils.REPORT_CODE, 0));
+                Log.i("log", "report : " + data.getStringExtra(Utils.REPORT) 
+                             + " Report code : " + data.getIntExtra(Utils.REPORT_CODE, 0));
             }
 
         } else if (resultCode == Activity.RESULT_CANCELED) {
             if (requestCode == Utils.PIN_REQUEST_CODE) {
-                Log.i("log", "cancelled" + data.getStringExtra(Utils.REPORT) + " report code : " + data.getIntExtra(Utils.REPORT_CODE, 0));
+                Log.i("log", "cancelled" 
+                             + "report : "+ data.getStringExtra(Utils.REPORT) 
+                             + " report code : " + data.getIntExtra(Utils.REPORT_CODE, 0));
           }
          }
         }
