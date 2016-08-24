@@ -79,3 +79,9 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
           }
          }
         }
+
+   here you can get the result as `RESULT_OK` or `RESULT_CANCELED` for success and cancelled result respectively. in both the case the `REPORT` contains the success messages or error message and `REPORT_CODE` contains the success code or error code to know what was the error exactly.
+
+5. REPORT_CODE Table
+
+        sagar
