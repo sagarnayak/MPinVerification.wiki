@@ -84,7 +84,14 @@ Ever wanted to add an extra layer of security to your android app. give a pin ve
 
 5. REPORT_CODE Table
 
-        REPORT CODE  REPORT_NAME                           MESSAGE
-        10           REPORT_CODE_SUCCESS_PIN_SET           new pin setting is successful.
-        15           REPORT_CODE_SUCCESS_PIN_VERIFY        pin verification is successful.
-        11           REPORT_CODE_WRONG_OPERATION_TYPE      wrong operation type is sent
+        REPORT CODE                              MESSAGE
+        REPORT_CODE_SUCCESS_PIN_SET              new pin setting is successful.
+        REPORT_CODE_SUCCESS_PIN_VERIFY           pin verification is successful.
+        REPORT_CODE_WRONG_OPERATION_TYPE         wrong operation type is sent or no operation
+                                                 type is sent in intent.
+        REPORT_CODE_ACTIVITY_CANCELLED_BY_USER   if back button is pressed by user at the pin
+                                                 activity.
+        REPORT_CODE_MAX_NUMBER_OF_TRIES_REACHED  maximum number is tries is reached and the pin
+                                                 verification is not successful.
+        REPORT_CODE_KILLED_BY_SYSTEM             the acivity is killed by system for some reason
+        REPORT_CODE_BACK_PRESSED_BY_USER         back button is pressed by the user.
